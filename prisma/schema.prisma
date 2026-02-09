@@ -5,7 +5,6 @@ generator client {
 datasource db {
     provider = "postgresql"
 }
-
 model Food {
   id          Int      @id @default(autoincrement())
   name        String
